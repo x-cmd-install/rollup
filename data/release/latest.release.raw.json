@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/rollup/rollup/releases/462191923",
-  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/462191923/assets",
-  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/462191923/assets{?name,label}",
-  "html_url": "https://github.com/rollup/rollup/releases/tag/v4.69.0",
-  "id": 462191923,
+  "url": "https://api.github.com/repos/rollup/rollup/releases/464483184",
+  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/464483184/assets",
+  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/464483184/assets{?name,label}",
+  "html_url": "https://github.com/rollup/rollup/releases/tag/v4.69.2",
+  "id": 464483184,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAh_Tpc4bjH0z",
-  "tag_name": "v4.69.0",
+  "node_id": "RE_kwDOAh_Tpc4br3Nw",
+  "tag_name": "v4.69.2",
   "target_commitish": "master",
-  "name": "v4.69.0",
+  "name": "v4.69.2",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-11-29T07:52:02Z",
-  "updated_at": "2026-11-29T08:13:09Z",
-  "published_at": "2026-11-29T08:13:09Z",
+  "created_at": "2026-12-01T08:16:59Z",
+  "updated_at": "2026-12-01T08:40:24Z",
+  "published_at": "2026-12-01T08:40:24Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v4.69.0",
-  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v4.69.0",
-  "body": "## 4.69.0\n\n_2026-11-29_\n\n### Features\n\n- Respect the `--environment` option when loading the config file (#6690)\n- Move OpenBSD target to 8.0 (#6699)\n\n### Pull Requests\n\n- [#6690](https://github.com/rollup/rollup/pull/6690): Apply environment options when loading Rollup configs programmatically (@xixi-box, @lukastaegert)\n- [#6699](https://github.com/rollup/rollup/pull/6699): ci: bump openbsd version (7.8 -> 8.0) (@edshot99)",
+  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v4.69.2",
+  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v4.69.2",
+  "body": "## 4.69.2\n\n_2026-12-01_\n\n### Bug Fixes\n\n- Improve startup performance for non-MinGW Windows builds (#6709)\n\n### Pull Requests\n\n- [#6709](https://github.com/rollup/rollup/pull/6709): Only probe for MinGW when loading the Windows x64 binding (@marcpems, @lukastaegert)\n- [#6710](https://github.com/rollup/rollup/pull/6710): Add a Security page documenting the limits of our guarantees (@lukastaegert)\n- [#6711](https://github.com/rollup/rollup/pull/6711): docs: illustrate multiple outputs with the JavaScript API (@lxj808624, @lukastaegert)",
   "mentions_count": 3
 }
