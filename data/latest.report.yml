@@ -7,7 +7,7 @@ about:
   latestVersion: "v4.69.3"
   latestRelease: "v4.69.3"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T23:11:03Z
+  collectedAt: 2026-12-04T01:46:49Z
 timeline:
   created: 2015-05-14
   lastCommit: 2026-12-02
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-12-02
   lastPrerelease: 
 popularity:
-  star: 26318
+  star: 26321
   watcher: 260
-  fork: 2013
+  fork: 2001
   release: 630
   contributor: 497
-  pullRequest: 3050
+  pullRequest: 3053
   issue: 3532
 language:
   JavaScript: 8773670
@@ -32,63 +32,63 @@ language:
 totalBytes: 10226314
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 15
-    mergedPR: 63
-    openPR: 10
-    closedIssue: 9
+    mergedPR: 61
+    openPR: 13
+    closedIssue: 8
     openIssue: 3
     commit: 83
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 32
-    mergedPR: 123
-    openPR: 12
+    mergedPR: 119
+    openPR: 15
     closedIssue: 13
     openIssue: 5
     commit: 163
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 38
-    mergedPR: 164
-    openPR: 12
+    mergedPR: 158
+    openPR: 15
     closedIssue: 15
     openIssue: 5
     commit: 204
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 46
     mergedPR: 229
-    openPR: 17
+    openPR: 20
     closedIssue: 23
     openIssue: 5
     commit: 282
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 65
     mergedPR: 373
-    openPR: 21
+    openPR: 24
     closedIssue: 43
     openIssue: 10
     commit: 456
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 100
-    mergedPR: 623
-    openPR: 26
-    closedIssue: 142
+    mergedPR: 622
+    openPR: 29
+    closedIssue: 140
     openIssue: 50
-    commit: 777
+    commit: 775
 total:
   release: 630
   mergedPR: 2659
-  openPR: 31
+  openPR: 34
   closedIssue: 2964
   openIssue: 568
   commit: 6564
 ---
 path: /home/runner/.x-repo/github.com/rollup/rollup
-collectedAt: 2026-12-02T23:11:17Z
+collectedAt: 2026-12-04T01:46:59Z
 loc:
   JavaScript:
     code: 249194
