@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/rollup/rollup/releases/466135123",
-  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/466135123/assets",
-  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/466135123/assets{?name,label}",
-  "html_url": "https://github.com/rollup/rollup/releases/tag/v4.69.3",
-  "id": 466135123,
+  "url": "https://api.github.com/repos/rollup/rollup/releases/469154880",
+  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/469154880/assets",
+  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/469154880/assets{?name,label}",
+  "html_url": "https://github.com/rollup/rollup/releases/tag/v4.70.0",
+  "id": 469154880,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAh_Tpc4byKhT",
-  "tag_name": "v4.69.3",
+  "node_id": "RE_kwDOAh_Tpc4b9rxA",
+  "tag_name": "v4.70.0",
   "target_commitish": "master",
-  "name": "v4.69.3",
+  "name": "v4.70.0",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-02T09:37:50Z",
-  "updated_at": "2026-12-02T10:25:34Z",
-  "published_at": "2026-12-02T10:25:34Z",
+  "created_at": "2026-12-04T12:20:43Z",
+  "updated_at": "2026-12-04T12:48:51Z",
+  "published_at": "2026-12-04T12:48:51Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v4.69.3",
-  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v4.69.3",
-  "body": "## 4.69.3\n\n_2026-12-02_\n\n### Bug Fixes\n\n- Support config file paths with quotes and special characters in transpiled config files (#6712)\n\n### Pull Requests\n\n- [#6712](https://github.com/rollup/rollup/pull/6712): Escape config file paths in transpiled import.meta (@lukastaegert)",
-  "mentions_count": 1
+  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v4.70.0",
+  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v4.70.0",
+  "body": "## 4.70.0\n\n_2026-12-04_\n\n### Features\n\n- Add a new `originalMessage` parameter to augmented rollup logs (#6714)\n\n### Bug Fixes\n\n- Allow specifying \"-\" for stdin as parameter of the `input` CLI option (#6688)\n\n### Pull Requests\n\n- [#6688](https://github.com/rollup/rollup/pull/6688): Fix bare dash values for CLI input and file (@azizu06, @lukastaegert)\n- [#6714](https://github.com/rollup/rollup/pull/6714): Preserve original messages in augmented logs (@clean99)\n- [#6715](https://github.com/rollup/rollup/pull/6715): Update minor/patch updates (@renovate[bot])\n- [#6716](https://github.com/rollup/rollup/pull/6716): Lock file maintenance (@renovate[bot], @lukastaegert)",
+  "mentions_count": 4
 }
