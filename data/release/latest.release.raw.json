@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/rollup/rollup/releases/469154880",
-  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/469154880/assets",
-  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/469154880/assets{?name,label}",
-  "html_url": "https://github.com/rollup/rollup/releases/tag/v4.70.0",
-  "id": 469154880,
+  "url": "https://api.github.com/repos/rollup/rollup/releases/473880608",
+  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/473880608/assets",
+  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/473880608/assets{?name,label}",
+  "html_url": "https://github.com/rollup/rollup/releases/tag/v4.70.1",
+  "id": 473880608,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAh_Tpc4b9rxA",
-  "tag_name": "v4.70.0",
+  "node_id": "RE_kwDOAh_Tpc4cPtgg",
+  "tag_name": "v4.70.1",
   "target_commitish": "master",
-  "name": "v4.70.0",
+  "name": "v4.70.1",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-04T12:20:43Z",
-  "updated_at": "2026-12-04T12:48:51Z",
-  "published_at": "2026-12-04T12:48:51Z",
+  "created_at": "2026-12-08T14:16:46Z",
+  "updated_at": "2026-12-08T14:46:42Z",
+  "published_at": "2026-12-08T14:46:42Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v4.70.0",
-  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v4.70.0",
-  "body": "## 4.70.0\n\n_2026-12-04_\n\n### Features\n\n- Add a new `originalMessage` parameter to augmented rollup logs (#6714)\n\n### Bug Fixes\n\n- Allow specifying \"-\" for stdin as parameter of the `input` CLI option (#6688)\n\n### Pull Requests\n\n- [#6688](https://github.com/rollup/rollup/pull/6688): Fix bare dash values for CLI input and file (@azizu06, @lukastaegert)\n- [#6714](https://github.com/rollup/rollup/pull/6714): Preserve original messages in augmented logs (@clean99)\n- [#6715](https://github.com/rollup/rollup/pull/6715): Update minor/patch updates (@renovate[bot])\n- [#6716](https://github.com/rollup/rollup/pull/6716): Lock file maintenance (@renovate[bot], @lukastaegert)",
+  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v4.70.1",
+  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v4.70.1",
+  "body": "## 4.70.1\n\n_2026-12-08_\n\n### Bug Fixes\n\n- Ensure that exported anonymous functions can still keep their names inferred from their declaration in exported SystemJS bindings (#6701)\n\n### Pull Requests\n\n- [#6701](https://github.com/rollup/rollup/pull/6701): Preserve inferred names of anonymous functions and classes in SystemJS exports (@itisrmk, @devin-ai-integration[bot], @lukastaegert)\n- [#6720](https://github.com/rollup/rollup/pull/6720): docs: fix CLI and JS API statements that do not match Rollup (@imssurya, @lukastaegert)",
   "mentions_count": 4
 }
