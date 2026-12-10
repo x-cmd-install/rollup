@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/rollup/rollup/releases/473880608",
-  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/473880608/assets",
-  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/473880608/assets{?name,label}",
-  "html_url": "https://github.com/rollup/rollup/releases/tag/v4.70.1",
-  "id": 473880608,
+  "url": "https://api.github.com/repos/rollup/rollup/releases/475381575",
+  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/475381575/assets",
+  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/475381575/assets{?name,label}",
+  "html_url": "https://github.com/rollup/rollup/releases/tag/v4.70.2",
+  "id": 475381575,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAh_Tpc4cPtgg",
-  "tag_name": "v4.70.1",
+  "node_id": "RE_kwDOAh_Tpc4cVb9H",
+  "tag_name": "v4.70.2",
   "target_commitish": "master",
-  "name": "v4.70.1",
+  "name": "v4.70.2",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-08T14:16:46Z",
-  "updated_at": "2026-12-08T14:46:42Z",
-  "published_at": "2026-12-08T14:46:42Z",
+  "created_at": "2026-12-09T14:49:08Z",
+  "updated_at": "2026-12-09T15:14:05Z",
+  "published_at": "2026-12-09T15:14:05Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v4.70.1",
-  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v4.70.1",
-  "body": "## 4.70.1\n\n_2026-12-08_\n\n### Bug Fixes\n\n- Ensure that exported anonymous functions can still keep their names inferred from their declaration in exported SystemJS bindings (#6701)\n\n### Pull Requests\n\n- [#6701](https://github.com/rollup/rollup/pull/6701): Preserve inferred names of anonymous functions and classes in SystemJS exports (@itisrmk, @devin-ai-integration[bot], @lukastaegert)\n- [#6720](https://github.com/rollup/rollup/pull/6720): docs: fix CLI and JS API statements that do not match Rollup (@imssurya, @lukastaegert)",
-  "mentions_count": 4
+  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v4.70.2",
+  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v4.70.2",
+  "body": "## 4.70.2\n\n_2026-12-09_\n\n### Bug Fixes\n\n- Do not replace namespace member accesses with named imports for external namespaces that are reexported via an internal module (#6683)\n- Ensure namespace objects keep dynamic default exports dynamic (#6723)\n- Ensure the value of the export default declaration remains the value of the declaration if a reassigned variable is exported (#6726)\n- Support module ids with \":\" for global values on the command line (#6728)\n\n### Pull Requests\n\n- [#6683](https://github.com/rollup/rollup/pull/6683): fix: keep external star reexports dynamic in namespace access (@BlueX888, @lukastaegert)\n- [#6723](https://github.com/rollup/rollup/pull/6723): Keep default declaration namespace exports live (@clean99)\n- [#6726](https://github.com/rollup/rollup/pull/6726): Preserve default export values read before reassignment (@anlonely, @lukastaegert)\n- [#6728](https://github.com/rollup/rollup/pull/6728): Split --globals pairs at the last colon so module ids may contain colons (@farisbasha, @lukastaegert)\n- [#6730](https://github.com/rollup/rollup/pull/6730): Document how moduleSideEffects applies to static imports (@cheezone, @lukastaegert)",
+  "mentions_count": 6
 }
