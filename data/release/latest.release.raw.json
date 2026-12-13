@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/rollup/rollup/releases/475381575",
-  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/475381575/assets",
-  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/475381575/assets{?name,label}",
-  "html_url": "https://github.com/rollup/rollup/releases/tag/v4.70.2",
-  "id": 475381575,
+  "url": "https://api.github.com/repos/rollup/rollup/releases/480278652",
+  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/480278652/assets",
+  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/480278652/assets{?name,label}",
+  "html_url": "https://github.com/rollup/rollup/releases/tag/v4.71.0",
+  "id": 480278652,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAh_Tpc4cVb9H",
-  "tag_name": "v4.70.2",
+  "node_id": "RE_kwDOAh_Tpc4coHh8",
+  "tag_name": "v4.71.0",
   "target_commitish": "master",
-  "name": "v4.70.2",
+  "name": "v4.71.0",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-09T14:49:08Z",
-  "updated_at": "2026-12-09T15:14:05Z",
-  "published_at": "2026-12-09T15:14:05Z",
+  "created_at": "2026-12-13T09:34:40Z",
+  "updated_at": "2026-12-13T09:58:17Z",
+  "published_at": "2026-12-13T09:58:17Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v4.70.2",
-  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v4.70.2",
-  "body": "## 4.70.2\n\n_2026-12-09_\n\n### Bug Fixes\n\n- Do not replace namespace member accesses with named imports for external namespaces that are reexported via an internal module (#6683)\n- Ensure namespace objects keep dynamic default exports dynamic (#6723)\n- Ensure the value of the export default declaration remains the value of the declaration if a reassigned variable is exported (#6726)\n- Support module ids with \":\" for global values on the command line (#6728)\n\n### Pull Requests\n\n- [#6683](https://github.com/rollup/rollup/pull/6683): fix: keep external star reexports dynamic in namespace access (@BlueX888, @lukastaegert)\n- [#6723](https://github.com/rollup/rollup/pull/6723): Keep default declaration namespace exports live (@clean99)\n- [#6726](https://github.com/rollup/rollup/pull/6726): Preserve default export values read before reassignment (@anlonely, @lukastaegert)\n- [#6728](https://github.com/rollup/rollup/pull/6728): Split --globals pairs at the last colon so module ids may contain colons (@farisbasha, @lukastaegert)\n- [#6730](https://github.com/rollup/rollup/pull/6730): Document how moduleSideEffects applies to static imports (@cheezone, @lukastaegert)",
-  "mentions_count": 6
+  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v4.71.0",
+  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v4.71.0",
+  "body": "## 4.71.0\n\n_2026-12-13_\n\n### Features\n\n- Extend CommonJS detection for import.meta.url and file urls (#6737)\n\n### Bug Fixes\n\n- Track changes in sourcemaps when using the cache (#6721)\n- Escape characters in the current working directory when using plugin filters (#6733)\n- Ensure referenced object keys are retained in the left value of logical assignments (#6739)\n- Avoid invalid code when a simplifying a unary expression after a minus (#6740)\n\n### Pull Requests\n\n- [#6721](https://github.com/rollup/rollup/pull/6721): fix: invalidate cached module when load sourcemap changes (@ShianMike)\n- [#6733](https://github.com/rollup/rollup/pull/6733): Fix plugin hook filter patterns for glob characters in the cwd and in the browser build (@lukastaegert)\n- [#6734](https://github.com/rollup/rollup/pull/6734): Update minor/patch updates (@renovate[bot])\n- [#6735](https://github.com/rollup/rollup/pull/6735): Lock file maintenance (@renovate[bot], @lukastaegert)\n- [#6737](https://github.com/rollup/rollup/pull/6737): Resolve CommonJS import.meta.url in Node with a DOM shim (@azizu06)\n- [#6739](https://github.com/rollup/rollup/pull/6739): Keep the previous left value of logical assignments (@sohan-bhat)\n- [#6740](https://github.com/rollup/rollup/pull/6740): Insert a space when a simplified unary expression follows a minus (@slaymed)\n- [#6741](https://github.com/rollup/rollup/pull/6741): Stop counting updates in the watch test for a deleted file (@vjuux, @lukastaegert)",
+  "mentions_count": 7
 }
