@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 26,311 · **Forks**: 1,956 · **Open issues**: 3,534 · **Contributors**: 510
+- **Stars**: 26,309 · **Forks**: 1,959 · **Open issues**: 3,534 · **Contributors**: 510
 
 ## Totals (cumulative)
 
-- **Releases**: 635 · **Merged PRs**: 2688 · **Open PRs**: 38 · **Closed issues**: 2970 · **Open issues**: 564 · **Commits**: 6596
+- **Releases**: 635 · **Merged PRs**: 2688 · **Open PRs**: 41 · **Closed issues**: 2970 · **Open issues**: 564 · **Commits**: 6596
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 15 | 60 | 16 | 4 | 2 | 65 |
-| last60d | 2026-10-16 | 30 | 127 | 19 | 12 | 4 | 151 |
-| 90d | 2026-09-16 | 41 | 179 | 19 | 17 | 5 | 216 |
-| last180d | 2026-06-18 | 50 | 248 | 24 | 25 | 5 | 298 |
-| 360d | 2025-12-20 | 68 | 394 | 28 | 44 | 9 | 472 |
-| last720d | 2024-12-25 | 100 | 645 | 33 | 140 | 49 | 800 |
+| 30d | 2026-11-16 | 15 | 59 | 19 | 4 | 2 | 65 |
+| last60d | 2026-10-17 | 30 | 125 | 22 | 12 | 4 | 151 |
+| 90d | 2026-09-17 | 41 | 178 | 22 | 17 | 5 | 216 |
+| last180d | 2026-06-19 | 50 | 248 | 27 | 25 | 5 | 298 |
+| 360d | 2025-12-21 | 67 | 394 | 31 | 44 | 9 | 472 |
+| last720d | 2024-12-26 | 100 | 645 | 36 | 140 | 49 | 800 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for rollup lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:33:10Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:09:08Z._
