@@ -14,14 +14,14 @@ x install rollup
 
 ## Code insight
 
-Total: **317,530** lines of code across **13663** files in the top 5 languages.
+Total: **347,518** lines of code across **14494** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 250,987 | 4,631 | 25,206 | 13059 |
-| TypeScript | 37,656 | 1,511 | 3,096 | 378 |
-| Json | 22,850 | 0 | 0 | 89 |
-| Rust | 5,377 | 340 | 481 | 113 |
+| JavaScript | 266,782 | 4,667 | 26,327 | 13823 |
+| TypeScript | 53,509 | 1,915 | 4,582 | 437 |
+| Json | 20,140 | 0 | 0 | 94 |
+| Rust | 6,373 | 360 | 552 | 116 |
 | Html | 250 | 0 | 0 | 24 |
 
 ## OpenSSF Scorecard
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v4.71.1` (2026-12-15)
-- **Last commit**: 2026-12-15
+- **Latest**: `v5.0.0` (2026-12-17)
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 26,309 · **Forks**: 1,959 · **Open issues**: 3,534 · **Contributors**: 510
+- **Stars**: 26,307 · **Forks**: 1,961 · **Open issues**: 3,534 · **Contributors**: 510
 
 ## Totals (cumulative)
 
-- **Releases**: 635 · **Merged PRs**: 2688 · **Open PRs**: 41 · **Closed issues**: 2970 · **Open issues**: 564 · **Commits**: 6596
+- **Releases**: 636 · **Merged PRs**: 2690 · **Open PRs**: 43 · **Closed issues**: 2970 · **Open issues**: 564 · **Commits**: 6628
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 15 | 59 | 19 | 4 | 2 | 65 |
-| last60d | 2026-10-17 | 30 | 125 | 22 | 12 | 4 | 151 |
-| 90d | 2026-09-17 | 41 | 178 | 22 | 17 | 5 | 216 |
-| last180d | 2026-06-19 | 50 | 248 | 27 | 25 | 5 | 298 |
-| 360d | 2025-12-21 | 67 | 394 | 31 | 44 | 9 | 472 |
-| last720d | 2024-12-26 | 100 | 645 | 36 | 140 | 49 | 800 |
+| 30d | 2026-11-17 | 15 | 59 | 21 | 4 | 2 | 77 |
+| last60d | 2026-10-18 | 29 | 124 | 25 | 12 | 4 | 168 |
+| 90d | 2026-09-18 | 42 | 178 | 25 | 17 | 5 | 242 |
+| last180d | 2026-06-20 | 49 | 249 | 30 | 25 | 5 | 326 |
+| 360d | 2025-12-22 | 68 | 395 | 34 | 44 | 9 | 502 |
+| last720d | 2024-12-27 | 100 | 646 | 38 | 139 | 49 | 832 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for rollup lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:09:08Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:23:10Z._
