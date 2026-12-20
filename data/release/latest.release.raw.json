@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/rollup/rollup/releases/488127116",
-  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/488127116/assets",
-  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/488127116/assets{?name,label}",
-  "html_url": "https://github.com/rollup/rollup/releases/tag/v5.0.4",
-  "id": 488127116,
+  "url": "https://api.github.com/repos/rollup/rollup/releases/489353547",
+  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/489353547/assets",
+  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/489353547/assets{?name,label}",
+  "html_url": "https://github.com/rollup/rollup/releases/tag/v5.1.0",
+  "id": 489353547,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAh_Tpc4dGDqM",
-  "tag_name": "v5.0.4",
+  "node_id": "RE_kwDOAh_Tpc4dKvFL",
+  "tag_name": "v5.1.0",
   "target_commitish": "master",
-  "name": "v5.0.4",
+  "name": "v5.1.0",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-18T15:36:53Z",
-  "updated_at": "2026-12-18T15:54:25Z",
-  "published_at": "2026-12-18T15:54:25Z",
+  "created_at": "2026-12-19T18:34:24Z",
+  "updated_at": "2026-12-19T18:50:17Z",
+  "published_at": "2026-12-19T18:50:17Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v5.0.4",
-  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v5.0.4",
-  "body": "## 5.0.4\n\n_2026-12-18_\n\n### Bug Fixes\n\n- Ensure initialization errors in default exports in cycles are correctly detected (#6763)\n- Always retain invalid BigInt binary expressions (#6769)\n\n### Pull Requests\n\n- [#6763](https://github.com/rollup/rollup/pull/6763): Preserve default export initialization in circular imports (@snoopuppy582, @lukastaegert)\n- [#6769](https://github.com/rollup/rollup/pull/6769): Retain binary expressions on BigInt literals that always throw (@ynaamane, @lukastaegert)",
-  "mentions_count": 3
+  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v5.1.0",
+  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v5.1.0",
+  "body": "## 5.1.0\n\n_2026-12-19_\n\n### Features\n\n- Add CLI option to show watched file changes (#6754)\n\n### Bug Fixes\n\n- Use correct name `default` for default exported anonymous classes (#4377)\n- Support directory names starting with `..` (#6764)\n- Avoid invalid concatenated code when tree-shaking files with nonstandard line separators (#6783)\n- Ensure all configs are properly validate when passing multiple configs (#6784)\n\n### Pull Requests\n\n- [#4377](https://github.com/rollup/rollup/pull/4377): test: handles default export of anonymous class with correct name #4324 (@dnalborczyk, @lukastaegert)\n- [#6754](https://github.com/rollup/rollup/pull/6754): Show watched file changes with --watch.logFileEvents (@tanishqbaweja)\n- [#6758](https://github.com/rollup/rollup/pull/6758): docs: add Socket badge to README (@jerodsanto, @lukastaegert)\n- [#6764](https://github.com/rollup/rollup/pull/6764): Allow file name patterns in directories starting with two dots (@rafixbo, @lukastaegert)\n- [#6783](https://github.com/rollup/rollup/pull/6783): Keep CR, LS and PS line terminators in front of removed statements (@rf-liu)\n- [#6784](https://github.com/rollup/rollup/pull/6784): Validate each Rollup watch configuration independently (@avirenusurya, @lukastaegert)",
+  "mentions_count": 7
 }
