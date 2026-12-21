@@ -41,5 +41,17 @@
   "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v5.1.0",
   "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v5.1.0",
   "body": "## 5.1.0\n\n_2026-12-19_\n\n### Features\n\n- Add CLI option to show watched file changes (#6754)\n\n### Bug Fixes\n\n- Use correct name `default` for default exported anonymous classes (#4377)\n- Support directory names starting with `..` (#6764)\n- Avoid invalid concatenated code when tree-shaking files with nonstandard line separators (#6783)\n- Ensure all configs are properly validate when passing multiple configs (#6784)\n\n### Pull Requests\n\n- [#4377](https://github.com/rollup/rollup/pull/4377): test: handles default export of anonymous class with correct name #4324 (@dnalborczyk, @lukastaegert)\n- [#6754](https://github.com/rollup/rollup/pull/6754): Show watched file changes with --watch.logFileEvents (@tanishqbaweja)\n- [#6758](https://github.com/rollup/rollup/pull/6758): docs: add Socket badge to README (@jerodsanto, @lukastaegert)\n- [#6764](https://github.com/rollup/rollup/pull/6764): Allow file name patterns in directories starting with two dots (@rafixbo, @lukastaegert)\n- [#6783](https://github.com/rollup/rollup/pull/6783): Keep CR, LS and PS line terminators in front of removed statements (@rf-liu)\n- [#6784](https://github.com/rollup/rollup/pull/6784): Validate each Rollup watch configuration independently (@avirenusurya, @lukastaegert)",
+  "reactions": {
+    "url": "https://api.github.com/repos/rollup/rollup/releases/489353547/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
   "mentions_count": 7
 }
