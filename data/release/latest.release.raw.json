@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/rollup/rollup/releases/489353547",
-  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/489353547/assets",
-  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/489353547/assets{?name,label}",
-  "html_url": "https://github.com/rollup/rollup/releases/tag/v5.1.0",
-  "id": 489353547,
+  "url": "https://api.github.com/repos/rollup/rollup/releases/491335531",
+  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/491335531/assets",
+  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/491335531/assets{?name,label}",
+  "html_url": "https://github.com/rollup/rollup/releases/tag/v5.2.0",
+  "id": 491335531,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,33 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAh_Tpc4dKvFL",
-  "tag_name": "v5.1.0",
+  "node_id": "RE_kwDOAh_Tpc4dSS9r",
+  "tag_name": "v5.2.0",
   "target_commitish": "master",
-  "name": "v5.1.0",
+  "name": "v5.2.0",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-19T18:34:24Z",
-  "updated_at": "2026-12-19T18:50:17Z",
-  "published_at": "2026-12-19T18:50:17Z",
+  "created_at": "2026-12-21T14:08:29Z",
+  "updated_at": "2026-12-21T14:25:19Z",
+  "published_at": "2026-12-21T14:25:19Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v5.1.0",
-  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v5.1.0",
-  "body": "## 5.1.0\n\n_2026-12-19_\n\n### Features\n\n- Add CLI option to show watched file changes (#6754)\n\n### Bug Fixes\n\n- Use correct name `default` for default exported anonymous classes (#4377)\n- Support directory names starting with `..` (#6764)\n- Avoid invalid concatenated code when tree-shaking files with nonstandard line separators (#6783)\n- Ensure all configs are properly validate when passing multiple configs (#6784)\n\n### Pull Requests\n\n- [#4377](https://github.com/rollup/rollup/pull/4377): test: handles default export of anonymous class with correct name #4324 (@dnalborczyk, @lukastaegert)\n- [#6754](https://github.com/rollup/rollup/pull/6754): Show watched file changes with --watch.logFileEvents (@tanishqbaweja)\n- [#6758](https://github.com/rollup/rollup/pull/6758): docs: add Socket badge to README (@jerodsanto, @lukastaegert)\n- [#6764](https://github.com/rollup/rollup/pull/6764): Allow file name patterns in directories starting with two dots (@rafixbo, @lukastaegert)\n- [#6783](https://github.com/rollup/rollup/pull/6783): Keep CR, LS and PS line terminators in front of removed statements (@rf-liu)\n- [#6784](https://github.com/rollup/rollup/pull/6784): Validate each Rollup watch configuration independently (@avirenusurya, @lukastaegert)",
-  "reactions": {
-    "url": "https://api.github.com/repos/rollup/rollup/releases/489353547/reactions",
-    "total_count": 1,
-    "+1": 1,
-    "-1": 0,
-    "laugh": 0,
-    "hooray": 0,
-    "confused": 0,
-    "heart": 0,
-    "rocket": 0,
-    "eyes": 0
-  },
-  "mentions_count": 7
+  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v5.2.0",
+  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v5.2.0",
+  "body": "## 5.2.0\n\n_2026-12-21_\n\n### Features\n\n- Allow detecting if the default `sanitizeFileName` implementation is used via a flag (#6791)\n\n### Bug Fixes\n\n- Resolve an issue when a transformer that is not the last returns an AST (#6786)\n- Ignore inherited properties in `output.paths` and `output.globals` (#6788)\n- Extend valid identifier check to support non-ASCII letters in the name of IIFE bundles (#6790)\n\n### Pull Requests\n\n- [#6786](https://github.com/rollup/rollup/pull/6786): Discard the previous AST when a transform returns a string (@avirenusurya, @lukastaegert)\n- [#6787](https://github.com/rollup/rollup/pull/6787): Clarify how watch mode handles the cache option (@Alind1007, @lukastaegert)\n- [#6788](https://github.com/rollup/rollup/pull/6788): Ignore inherited object properties when looking up output.paths and output.globals (@josunghoon53, @lukastaegert)\n- [#6790](https://github.com/rollup/rollup/pull/6790): Allow non-ASCII letters in the name of iife bundles (@josunghoon53, @lukastaegert)\n- [#6791](https://github.com/rollup/rollup/pull/6791): Mark the default sanitizeFileName implementation (@Zhanfg, @lukastaegert)\n- [#6792](https://github.com/rollup/rollup/pull/6792): Document sharing assets across output formats (@Alind1007)\n- [#6793](https://github.com/rollup/rollup/pull/6793): Explain browser entry resolution in the missing shims guide (@Alind1007)",
+  "mentions_count": 5
 }

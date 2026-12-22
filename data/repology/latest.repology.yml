@@ -89,7 +89,7 @@
 - repo: homebrew
   srcname: rollup
   visiblename: rollup
-  version: 4.70.2
+  version: 5.1.0
   origversion: null
   status: newest
   summary: Next-generation ES module bundler
@@ -99,8 +99,24 @@
   binnames:
     - rollup
   visiblename: rollup
-  version: 4.70.2
-  origversion: 4.70.2-1mamba
+  version: 5.0.4
+  origversion: 5.0.4-1mamba
+  status: legacy
+  summary: Next-generation ES module bundler
+  maintainers:
+    - silvan@openmamba.org
+  licenses:
+    - MIT
+  categories:
+    - Development/Tools
+- repo: openmamba
+  subrepo: devel-makedist
+  srcname: rollup
+  binnames:
+    - rollup
+  visiblename: rollup
+  version: 5.1.0
+  origversion: 5.1.0-1mamba
   status: newest
   summary: Next-generation ES module bundler
   maintainers:
@@ -116,7 +132,7 @@
     - rollup
   visiblename: rollup
   version: 3.29.5
-  origversion: 3.29.5-1.4
+  origversion: 3.29.5-1.5
   status: outdated
   summary: Module bundler for JavaScript
   licenses:
