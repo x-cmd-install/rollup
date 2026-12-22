@@ -14,13 +14,13 @@ x install rollup
 
 ## Code insight
 
-Total: **349,306** lines of code across **14633** files in the top 5 languages.
+Total: **349,626** lines of code across **14671** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 267,970 | 4,665 | 26,470 | 13962 |
-| TypeScript | 53,770 | 1,928 | 4,604 | 437 |
-| Json | 20,479 | 0 | 0 | 94 |
+| JavaScript | 268,309 | 4,672 | 26,521 | 14000 |
+| TypeScript | 53,785 | 1,931 | 4,606 | 437 |
+| Json | 20,445 | 0 | 0 | 94 |
 | Rust | 6,373 | 360 | 552 | 116 |
 | Html | 250 | 0 | 0 | 24 |
 
@@ -42,27 +42,37 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v5.1.0` (2026-12-19)
-- **Last commit**: 2026-12-19
+- **Latest**: `v5.2.0` (2026-12-21)
+- **Last commit**: 2026-12-22
 
 ## Popularity
 
-- **Stars**: 26,312 · **Forks**: 1,967 · **Open issues**: 3,536 · **Contributors**: 521
+- **Stars**: 26,327 · **Forks**: 1,910 · **Open issues**: 3,537 · **Contributors**: 523
 
 ## Totals (cumulative)
 
-- **Releases**: 641 · **Merged PRs**: 2722 · **Open PRs**: 41 · **Closed issues**: 2978 · **Open issues**: 558 · **Commits**: 6667
+- **Releases**: 642 · **Merged PRs**: 2734 · **Open PRs**: 39 · **Closed issues**: 2982 · **Open issues**: 555 · **Commits**: 6681
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 17 | 76 | 20 | 3 | 3 | 106 |
-| last60d | 2026-10-22 | 32 | 143 | 24 | 13 | 5 | 195 |
-| 90d | 2026-09-22 | 46 | 204 | 24 | 18 | 6 | 271 |
-| last180d | 2026-06-24 | 54 | 279 | 29 | 26 | 6 | 358 |
-| 360d | 2025-12-26 | 73 | 422 | 33 | 45 | 9 | 536 |
-| last720d | 2024-12-31 | 100 | 676 | 37 | 139 | 50 | 868 |
+| 30d | 2026-11-22 | 17 | 86 | 17 | 2 | 4 | 120 |
+| last60d | 2026-10-23 | 32 | 154 | 22 | 13 | 6 | 209 |
+| 90d | 2026-09-23 | 47 | 215 | 22 | 18 | 7 | 285 |
+| last180d | 2026-06-25 | 55 | 287 | 27 | 26 | 7 | 372 |
+| 360d | 2025-12-27 | 74 | 432 | 31 | 45 | 10 | 550 |
+| last720d | 2025-01-01 | 100 | 687 | 35 | 140 | 50 | 882 |
+
+## Distribution status
+
+Reported by **10** distros on [repology.org](https://repology.org/project/rollup). **2** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `5.1.0` | ✅ latest |
+| Alpine edge | `4.60.3` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.29.5` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +83,4 @@ Install metadata for rollup lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:45:52Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:49:40Z._
