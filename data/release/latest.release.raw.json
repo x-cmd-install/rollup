@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/rollup/rollup/releases/491335531",
-  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/491335531/assets",
-  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/491335531/assets{?name,label}",
-  "html_url": "https://github.com/rollup/rollup/releases/tag/v5.2.0",
-  "id": 491335531,
+  "url": "https://api.github.com/repos/rollup/rollup/releases/493350346",
+  "assets_url": "https://api.github.com/repos/rollup/rollup/releases/493350346/assets",
+  "upload_url": "https://uploads.github.com/repos/rollup/rollup/releases/493350346/assets{?name,label}",
+  "html_url": "https://github.com/rollup/rollup/releases/tag/v5.2.1",
+  "id": 493350346,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAh_Tpc4dSS9r",
-  "tag_name": "v5.2.0",
+  "node_id": "RE_kwDOAh_Tpc4dZ-3K",
+  "tag_name": "v5.2.1",
   "target_commitish": "master",
-  "name": "v5.2.0",
+  "name": "v5.2.1",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-21T14:08:29Z",
-  "updated_at": "2026-12-21T14:25:19Z",
-  "published_at": "2026-12-21T14:25:19Z",
+  "created_at": "2026-12-22T18:27:04Z",
+  "updated_at": "2026-12-22T18:44:33Z",
+  "published_at": "2026-12-22T18:44:33Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v5.2.0",
-  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v5.2.0",
-  "body": "## 5.2.0\n\n_2026-12-21_\n\n### Features\n\n- Allow detecting if the default `sanitizeFileName` implementation is used via a flag (#6791)\n\n### Bug Fixes\n\n- Resolve an issue when a transformer that is not the last returns an AST (#6786)\n- Ignore inherited properties in `output.paths` and `output.globals` (#6788)\n- Extend valid identifier check to support non-ASCII letters in the name of IIFE bundles (#6790)\n\n### Pull Requests\n\n- [#6786](https://github.com/rollup/rollup/pull/6786): Discard the previous AST when a transform returns a string (@avirenusurya, @lukastaegert)\n- [#6787](https://github.com/rollup/rollup/pull/6787): Clarify how watch mode handles the cache option (@Alind1007, @lukastaegert)\n- [#6788](https://github.com/rollup/rollup/pull/6788): Ignore inherited object properties when looking up output.paths and output.globals (@josunghoon53, @lukastaegert)\n- [#6790](https://github.com/rollup/rollup/pull/6790): Allow non-ASCII letters in the name of iife bundles (@josunghoon53, @lukastaegert)\n- [#6791](https://github.com/rollup/rollup/pull/6791): Mark the default sanitizeFileName implementation (@Zhanfg, @lukastaegert)\n- [#6792](https://github.com/rollup/rollup/pull/6792): Document sharing assets across output formats (@Alind1007)\n- [#6793](https://github.com/rollup/rollup/pull/6793): Explain browser entry resolution in the missing shims guide (@Alind1007)",
-  "mentions_count": 5
+  "tarball_url": "https://api.github.com/repos/rollup/rollup/tarball/v5.2.1",
+  "zipball_url": "https://api.github.com/repos/rollup/rollup/zipball/v5.2.1",
+  "body": "## 5.2.1\n\n_2026-12-22_\n\n### Bug Fixes\n\n- Keep unnamed CLI inputs whose alias collides with another input (#6789)\n- Prevent line breaks in block comments from changing tree-shaken expressions (#6796)\n- Ensure entry chunks are presented in a deterministic order (#6799)\n- Avoid invalid syntax in certain edge cases around delete and typeof operands (#6800)\n- Do not bind this when a simplified callee is an optional chain (#6801)\n- Resolve a shadowing issue with SystemJS (#6802)\n- Keep exports of reassigned function and class declarations live (#6803)\n- Fully include object properties accessed via destructuring (#6809)\n\n### Pull Requests\n\n- [#6785](https://github.com/rollup/rollup/pull/6785): Preserve binary operator errors on BigInt literal bindings (@Twiink, @xixi-box, @Alind1007, @kjhq)\n- [#6789](https://github.com/rollup/rollup/pull/6789): Keep unnamed CLI inputs whose alias collides with another input (@josunghoon53)\n- [#6796](https://github.com/rollup/rollup/pull/6796): Prevent line breaks in block comments from changing tree-shaken expressions (@rf-liu, @lukastaegert)\n- [#6797](https://github.com/rollup/rollup/pull/6797): docs: explain the virtual module plugin example (@alphan3231, @lukastaegert)\n- [#6798](https://github.com/rollup/rollup/pull/6798): Explain JSON parse errors from transitive imports (@Alind1007)\n- [#6799](https://github.com/rollup/rollup/pull/6799): Return entry chunks in input order (@Alind1007)\n- [#6800](https://github.com/rollup/rollup/pull/6800): Keep the meaning of simplified delete and typeof operands (@sohan-bhat)\n- [#6801](https://github.com/rollup/rollup/pull/6801): Do not bind this when a simplified callee is an optional chain (@sohan-bhat)\n- [#6802](https://github.com/rollup/rollup/pull/6802): Do not shadow SystemJS exports named v (@sohan-bhat)\n- [#6803](https://github.com/rollup/rollup/pull/6803): Keep exports of reassigned function and class declarations live (@sohan-bhat)\n- [#6804](https://github.com/rollup/rollup/pull/6804): Show how to investigate and report a slow build (@Alind1007)\n- [#6809](https://github.com/rollup/rollup/pull/6809): Fully include object properties accessed via destructuring (@kjhq, @lukastaegert)",
+  "mentions_count": 9
 }
