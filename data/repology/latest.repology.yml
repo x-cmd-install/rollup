@@ -30,11 +30,11 @@
   binname: rollup
   visiblename: rollup
   version: 4.60.3
-  origversion: 4.60.3-r0
+  origversion: 4.60.3-r1
   status: outdated
   summary: The new cool ES module bundler
   maintainers:
-    - lauren@selfisekai.rocks
+    - fallback-mnt-alpine@repology
   licenses:
     - MIT AND ISC AND 0BSD
 - repo: alpine_edge
@@ -43,11 +43,11 @@
   binname: rollup-doc
   visiblename: rollup-doc
   version: 4.60.3
-  origversion: 4.60.3-r0
+  origversion: 4.60.3-r1
   status: outdated
   summary: The new cool ES module bundler (documentation)
   maintainers:
-    - lauren@selfisekai.rocks
+    - fallback-mnt-alpine@repology
   licenses:
     - MIT AND ISC AND 0BSD
 - repo: alt_p11
@@ -89,7 +89,7 @@
 - repo: homebrew
   srcname: rollup
   visiblename: rollup
-  version: 5.1.0
+  version: 5.2.1
   origversion: null
   status: newest
   summary: Next-generation ES module bundler
@@ -99,24 +99,8 @@
   binnames:
     - rollup
   visiblename: rollup
-  version: 5.0.4
-  origversion: 5.0.4-1mamba
-  status: legacy
-  summary: Next-generation ES module bundler
-  maintainers:
-    - silvan@openmamba.org
-  licenses:
-    - MIT
-  categories:
-    - Development/Tools
-- repo: openmamba
-  subrepo: devel-makedist
-  srcname: rollup
-  binnames:
-    - rollup
-  visiblename: rollup
-  version: 5.1.0
-  origversion: 5.1.0-1mamba
+  version: 5.2.1
+  origversion: 5.2.1-1mamba
   status: newest
   summary: Next-generation ES module bundler
   maintainers:
