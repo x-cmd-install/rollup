@@ -47,32 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 26,347 · **Forks**: 1,916 · **Open issues**: 3,545 · **Contributors**: 524
+- **Stars**: 26,348 · **Forks**: 1,916 · **Open issues**: 3,546 · **Contributors**: 524
 
 ## Totals (cumulative)
 
-- **Releases**: 643 · **Merged PRs**: 2738 · **Open PRs**: 53 · **Closed issues**: 2984 · **Open issues**: 561 · **Commits**: 6692
+- **Releases**: 643 · **Merged PRs**: 2738 · **Open PRs**: 56 · **Closed issues**: 2984 · **Open issues**: 562 · **Commits**: 6692
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 18 | 82 | 28 | 3 | 10 | 129 |
-| last60d | 2026-10-28 | 32 | 154 | 36 | 14 | 13 | 218 |
-| 90d | 2026-09-28 | 47 | 211 | 36 | 18 | 14 | 294 |
-| last180d | 2026-06-30 | 56 | 289 | 41 | 26 | 14 | 381 |
-| 360d | 2026-01-01 | 75 | 432 | 45 | 46 | 17 | 559 |
-| last720d | 2025-01-06 | 100 | 687 | 49 | 138 | 57 | 890 |
-
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/rollup). **2** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `5.2.1` | ✅ latest |
-| Alpine edge | `4.60.3` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.29.5` | ⚠️ outdated |
+| 30d | 2026-11-28 | 17 | 82 | 31 | 3 | 11 | 104 |
+| last60d | 2026-10-29 | 31 | 149 | 39 | 14 | 13 | 194 |
+| 90d | 2026-09-29 | 47 | 210 | 39 | 17 | 15 | 279 |
+| last180d | 2026-07-01 | 56 | 289 | 44 | 26 | 15 | 381 |
+| 360d | 2026-01-02 | 75 | 430 | 48 | 46 | 18 | 548 |
+| last720d | 2025-01-07 | 100 | 687 | 52 | 138 | 58 | 887 |
 
 ## Improve this data
 
@@ -83,4 +73,4 @@ Install metadata for rollup lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:50:47Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:43:48Z._
