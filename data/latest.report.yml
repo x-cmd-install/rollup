@@ -7,7 +7,7 @@ about:
   latestVersion: "v5.2.1"
   latestRelease: "v5.2.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:59:34Z
+  collectedAt: 2027-01-02T06:28:08Z
 timeline:
   created: 2015-05-14
   lastCommit: 2026-12-28
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-22
   lastPrerelease: 
 popularity:
-  star: 26337
+  star: 26335
   watcher: 281
-  fork: 1919
+  fork: 1923
   release: 643
   contributor: 523
-  pullRequest: 3181
-  issue: 3546
+  pullRequest: 3183
+  issue: 3547
 language:
   JavaScript: 9294447
   TypeScript: 1758334
@@ -32,63 +32,63 @@ language:
 totalBytes: 11319006
 recent:
   last30d:
-    since: 2026-12-02
-    release: 14
-    mergedPR: 76
-    openPR: 47
+    since: 2026-12-03
+    release: 13
+    mergedPR: 74
+    openPR: 49
     closedIssue: 3
-    openIssue: 11
+    openIssue: 12
     commit: 107
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 28
-    mergedPR: 142
-    openPR: 53
-    closedIssue: 13
-    openIssue: 13
+    mergedPR: 141
+    openPR: 55
+    closedIssue: 12
+    openIssue: 14
     commit: 197
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 45
-    mergedPR: 202
-    openPR: 55
+    mergedPR: 201
+    openPR: 57
     closedIssue: 17
-    openIssue: 15
+    openIssue: 16
     commit: 282
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 56
-    mergedPR: 285
-    openPR: 60
+    mergedPR: 284
+    openPR: 62
     closedIssue: 26
-    openIssue: 15
+    openIssue: 16
     commit: 384
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 74
     mergedPR: 430
-    openPR: 64
-    closedIssue: 46
-    openIssue: 18
+    openPR: 66
+    closedIssue: 45
+    openIssue: 19
     commit: 551
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
     mergedPR: 686
-    openPR: 68
+    openPR: 70
     closedIssue: 134
     openIssue: 55
     commit: 885
 total:
   release: 643
   mergedPR: 2740
-  openPR: 72
+  openPR: 74
   closedIssue: 2984
-  openIssue: 562
+  openIssue: 563
   commit: 6695
 ---
 path: /home/runner/.x-repo/github.com/rollup/rollup
-collectedAt: 2027-01-01T06:59:42Z
+collectedAt: 2027-01-02T06:28:19Z
 loc:
   JavaScript:
     code: 268704
@@ -275,4 +275,4 @@ checks:
     reason: 'internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `cursor` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
     details: null
 ---
-{"id":493350346,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAh_Tpc4dZ-3K","tag_name":"v5.2.1","target_commitish":"master","name":"v5.2.1","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-22T18:27:04Z","updated_at":"2026-12-22T18:44:33Z","published_at":"2026-12-22T18:44:33Z","assets":[],"body":"## 5.2.1\n\n_2026-12-22_\n\n### Bug Fixes\n\n- Keep unnamed CLI inputs whose alias collides with another input (#6789)\n- Prevent line breaks in block comments from changing tree-shaken expressions (#6796)\n- Ensure entry chunks are presented in a deterministic order (#6799)\n- Avoid invalid syntax in certain edge cases around delete and typeof operands (#6800)\n- Do not bind this when a simplified callee is an optional chain (#6801)\n- Resolve a shadowing issue with SystemJS (#6802)\n- Keep exports of reassigned function and class declarations live (#6803)\n- Fully include object properties accessed via destructuring (#6809)\n\n### Pull Requests\n\n- [#6785](https://github.com/rollup/rollup/pull/6785): Preserve binary operator errors on BigInt literal bindings (@Twiink, @xixi-box, @Alind1007, @kjhq)\n- [#6789](https://github.com/rollup/rollup/pull/6789): Keep unnamed CLI inputs whose alias collides with another input (@josunghoon53)\n- [#6796](https://github.com/rollup/rollup/pull/6796): Prevent line breaks in block comments from changing tree-shaken expressions (@rf-liu, @lukastaegert)\n- [#6797](https://github.com/rollup/rollup/pull/6797): docs: explain the virtual module plugin example (@alphan3231, @lukastaegert)\n- [#6798](https://github.com/rollup/rollup/pull/6798): Explain JSON parse errors from transitive imports (@Alind1007)\n- [#6799](https://github.com/rollup/rollup/pull/6799): Return entry chunks in input order (@Alind1007)\n- [#6800](https://github.com/rollup/rollup/pull/6800): Keep the meaning of simplified delete and typeof operands (@sohan-bhat)\n- [#6801](https://github.com/rollup/rollup/pull/6801): Do not bind this when a simplified callee is an optional chain (@sohan-bhat)\n- [#6802](https://github.com/rollup/rollup/pull/6802): Do not shadow SystemJS exports named v (@sohan-bhat)\n- [#6803](https://github.com/rollup/rollup/pull/6803): Keep exports of reassigned function and class declarations live (@sohan-bhat)\n- [#6804](https://github.com/rollup/rollup/pull/6804): Show how to investigate and report a slow build (@Alind1007)\n- [#6809](https://github.com/rollup/rollup/pull/6809): Fully include object properties accessed via destructuring (@kjhq, @lukastaegert)","mentions_count":9}
+{"id":493350346,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAh_Tpc4dZ-3K","tag_name":"v5.2.1","target_commitish":"master","name":"v5.2.1","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-22T18:27:04Z","updated_at":"2026-12-22T18:44:33Z","published_at":"2026-12-22T18:44:33Z","assets":[],"body":"## 5.2.1\n\n_2026-12-22_\n\n### Bug Fixes\n\n- Keep unnamed CLI inputs whose alias collides with another input (#6789)\n- Prevent line breaks in block comments from changing tree-shaken expressions (#6796)\n- Ensure entry chunks are presented in a deterministic order (#6799)\n- Avoid invalid syntax in certain edge cases around delete and typeof operands (#6800)\n- Do not bind this when a simplified callee is an optional chain (#6801)\n- Resolve a shadowing issue with SystemJS (#6802)\n- Keep exports of reassigned function and class declarations live (#6803)\n- Fully include object properties accessed via destructuring (#6809)\n\n### Pull Requests\n\n- [#6785](https://github.com/rollup/rollup/pull/6785): Preserve binary operator errors on BigInt literal bindings (@Twiink, @xixi-box, @Alind1007, @kjhq)\n- [#6789](https://github.com/rollup/rollup/pull/6789): Keep unnamed CLI inputs whose alias collides with another input (@josunghoon53)\n- [#6796](https://github.com/rollup/rollup/pull/6796): Prevent line breaks in block comments from changing tree-shaken expressions (@rf-liu, @lukastaegert)\n- [#6797](https://github.com/rollup/rollup/pull/6797): docs: explain the virtual module plugin example (@alphan3231, @lukastaegert)\n- [#6798](https://github.com/rollup/rollup/pull/6798): Explain JSON parse errors from transitive imports (@Alind1007)\n- [#6799](https://github.com/rollup/rollup/pull/6799): Return entry chunks in input order (@Alind1007)\n- [#6800](https://github.com/rollup/rollup/pull/6800): Keep the meaning of simplified delete and typeof operands (@sohan-bhat)\n- [#6801](https://github.com/rollup/rollup/pull/6801): Do not bind this when a simplified callee is an optional chain (@sohan-bhat)\n- [#6802](https://github.com/rollup/rollup/pull/6802): Do not shadow SystemJS exports named v (@sohan-bhat)\n- [#6803](https://github.com/rollup/rollup/pull/6803): Keep exports of reassigned function and class declarations live (@sohan-bhat)\n- [#6804](https://github.com/rollup/rollup/pull/6804): Show how to investigate and report a slow build (@Alind1007)\n- [#6809](https://github.com/rollup/rollup/pull/6809): Fully include object properties accessed via destructuring (@kjhq, @lukastaegert)","reactions":{"total_count":1,"+1":1,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0},"mentions_count":9}
